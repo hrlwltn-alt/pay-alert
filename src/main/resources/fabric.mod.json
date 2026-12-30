@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1, "id": "payalert", "version": "1.0.0",
+  "name": "Pay Alert", "description": "Animated alerts when someone pays you.",
+  "environment": "client",
+  "entrypoints": { "client": ["payalert.PayAlert"] },
+  "depends": { "minecraft": "~1.21.1", "fabricloader": ">=0.16.0", "fabric-api": "*", "java": ">=21" }
+}
